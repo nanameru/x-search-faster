@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Search Faster"
+  short_description: "Hermes x_search_toolでX投稿を取得"
+  default_prompt: "Use $x-search-faster to search X and return post links, text, like counts, and authors."
